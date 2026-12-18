@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "saa_minecraft_jo.aternos.me",
-    "port":32826,
+    "ip": "retro3mknogref.aternos.me",
+    "port":51485,
     "version": "1.19.1",
     "try-creative": false
   },
